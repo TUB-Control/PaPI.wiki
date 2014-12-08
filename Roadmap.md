@@ -1,9 +1,10 @@
 **PaPI v0.7:**
-* Plot-Plugin is able to use variable vector inputs for one timestamp.
+* Plot-Plugin is able to use variable vector inputs for one timestamp
 * ORTD_UDP plugin
 
 **PaPI v0.8:**
-* Visual plugin can be a wizard. It can create plugins and control subscriptions.
+* Visual plugin can be a wizard. It can create plugins and control subscriptions
+* signal names "display" names and internal names
 
 **PaPI v0.9: Beta**
 * Sphinx doc on git
