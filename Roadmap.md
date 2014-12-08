@@ -23,5 +23,6 @@
 * Tabs for GUI
 * Event system 2.0, no DOptionalData anymore
 * Commandline
+* Experiment recording and playback
 * new plugin accessible subscribe dialog for data management
 * better error codes for back end
