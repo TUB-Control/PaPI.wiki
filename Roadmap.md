@@ -20,6 +20,7 @@
 **Future features:**
 
 **PaPI v2.0:**
+* acitons for check alive error handling
 * Tabs for GUI
 * Event system 2.0, no DOptionalData anymore
 * Commandline
