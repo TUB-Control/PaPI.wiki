@@ -12,6 +12,7 @@
 **PaPI v1.0: final**
 * new Icons
 * GUI run/edit mode
+* Load background image for GUI
 
 
 ***
@@ -19,6 +20,7 @@
 **Future features:**
 
 **PaPI v2.0:**
+* Tabs for GUI
 * Event system 2.0, no DOptionalData anymore
 * Commandline
 * new plugin accessible subscribe dialog for data management
