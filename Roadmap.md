@@ -13,9 +13,13 @@
 * new Icons
 * GUI run/edit mode
 
+
+***
+
+**Future features:**
+
 **PaPI v2.0:**
 * Event system 2.0, no DOptionalData anymore
 * Commandline
 * new plugin accessible subscribe dialog for data management
 * better error codes for back end
-
