@@ -5,6 +5,7 @@
 **PaPI v0.8:**
 * Visual plugin can be a wizard. It can create plugins and control subscriptions
 * signal names "display" names and internal names
+* Fixed big performance issue for file browser
 
 **PaPI v0.9: Beta**
 * Sphinx doc on git
