@@ -29,3 +29,4 @@
 * Experiment recording and playback
 * new plugin accessible subscribe dialog for data management
 * better error codes for back end
+* PaPI could need an (interactive) help menu
