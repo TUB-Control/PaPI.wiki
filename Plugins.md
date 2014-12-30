@@ -1,6 +1,6 @@
 # Introduction
 
-The following plugins were provided by the plugin developer to realize an ease start with PaPI.
+The following plugins were provided by the PaPI developers to realize an ease start with PaPI.
 
 ## Visual Plugins
 
