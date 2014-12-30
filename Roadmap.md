@@ -12,7 +12,6 @@
 * Installation Tutorial
 
 **PaPI v1.0: final**
-* new Icons
 * GUI run/edit mode
 * Load background image for GUI
 
