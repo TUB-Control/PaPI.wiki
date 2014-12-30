@@ -15,4 +15,5 @@ Start a small server on port 9999
 Start PaPI and load the ExampleFourier Configuration
 
 `python3.4 main.py`
+
 `cfg_collection/ExampleFourier.xml`
