@@ -39,11 +39,14 @@ It is necessary to imports this objects:
 from papi.data.DParameter import DParameter
 ```
 
-At first two parameters are created and the PaPI-backend gets informed.
-
+At first three parameters are created and the PaPI-backend gets informed.
+To limit possible user entries for the third parameter a regex was defined 
 ```python
 def start_init(self, config=None):
-   self.para1 = DParameter('type','ParameterName',InitWert,RangeArray,1)
-   self.para2 = DParameter('type','ParameterName',InitWert,RangeArray,1)
-   self.send_new_parameter_list([self.para1, self.para2])
+   self.para1 = DParameter('ParameterName1',default=0)
+   self.para2 = DParameter('ParameterName2',default=0)
+   self.para3 = DParameter('ParameterName3',default=0, Regex='^(1|0){1}$')
+   self.send_new_parameter_list([self.para1, self.para2, self.para2])
 ```
+
+It is also possible
