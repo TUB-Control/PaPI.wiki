@@ -32,6 +32,7 @@ def start_init(self, config=None):
 ```
 
 ### ... create Parameter
+
 Parameters are used to enable an external control for a plugin.
 
 It is necessary to imports this objects:
@@ -49,4 +50,40 @@ def start_init(self, config=None):
    self.send_new_parameter_list([self.para1, self.para2, self.para2])
 ```
 
-It is also possible
+### ... process new data
+
+The function ```execute``` is called by the PaPI backend with a currently received data set.
+Data is a dictionary with an entry 't' which contains the time vector. The other entries are data vectors. To determine the data source the corresponding block_name is given for a single execute step.
+
+```python
+def execute(self, Data=None, block_name = None):
+   time = Data['t']
+
+   for key in Data:
+      if key != 't':
+         data = Data[key]
+
+
+```
+
+### ... to react to parameter changes
+The ```set_parameter``` is always called when a parameter is changed. To determine the modified parameter the parameter's name is given as ```name```, of course the new value is also given as ```value```.
+The value is always from type `string` that means it may be necessary to cast the string as float, or int.
+
+```python
+def set_parameter(self, name, value):
+
+   if name == 'ParameterName1':
+      print(name + " --> " + str(value));
+
+   if name == 'ParameterName2':
+      new_int = int(float(value))
+      print(name + " --> " + str(new_int))
+
+   if name == 'ParameterName3':
+      if int(float(value)) == int('1'):
+         print(name + " --> " + " True ")
+      else:
+         print(name + " --> " + " False ")
+
+```
