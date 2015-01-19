@@ -1,4 +1,7 @@
-Used for profiling: line_profiler (https://pypi.python.org/pypi/line_profiler/)
+Used for profiling: 
+line_profiler (https://pypi.python.org/pypi/line_profiler/)
+
+(is not working in all processes)
 
 
 
