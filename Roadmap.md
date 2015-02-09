@@ -21,6 +21,7 @@
 **Future features:**
 
 **PaPI v2.0:**
+* create xml schema file for cfg loader validation
 * acitons for check alive error handling
 * Tabs for GUI
 * Event system 2.0, no DOptionalData anymore
