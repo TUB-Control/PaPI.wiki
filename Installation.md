@@ -17,7 +17,21 @@ If python3.4 interpreter cannot find or locate the installed packages (pyside or
 python interpreter is called (in case there are multiple installed).
 ## Windows 7
 
+### Python 3.4
+
 Install python3.4 from here: https://www.python.org/downloads/
+
+The python.exe should be added to the PATH variable -> could be done during the installation
+
+### PySide & Numpy
+
+Open a command line (maybe as administrator, depends on the installation directory of python3.4)
+
+`pip install -U PySide`
+
+Download and install numpy for python3.4 from here : http://sourceforge.net/projects/numpy/files/NumPy/1.9.2/
+
+### Get PaPI
 
 Download and unzip PaPI from here: https://github.com/TUB-Control/PaPI
 
