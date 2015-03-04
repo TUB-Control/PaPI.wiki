@@ -17,3 +17,10 @@ If python3.4 interpreter cannot find or locate the installed packages (pyside or
 python interpreter is called (in case there are multiple installed).
 ## Windows 7
 
+Install python3.4 from here: https://www.python.org/downloads/
+
+Download and unzip PaPI from here: https://github.com/TUB-Control/PaPI
+
+**OR**
+
+Download with git `git clone https://github.com/TUB-Control/PaPI.git PaPI`
