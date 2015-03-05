@@ -72,7 +72,6 @@ The value is always from type `string` that means it may be necessary to cast th
 
 ```python
 def set_parameter(self, name, value):
-
    if name == 'ParameterName1':
       print(name + " --> " + str(value));
 
@@ -86,4 +85,41 @@ def set_parameter(self, name, value):
       else:
          print(name + " --> " + " False ")
 
+```
+
+### ...to create a configuration
+
+It is possible to set a default configuration for every plugin which can be modified by the user during the creation process.
+
+```python
+def get_plugin_configuration(self):
+   config = {
+      'flag': {
+         'value': "0",
+         'regex': '^(1|0)$',
+         'type': 'bool',
+         'display_text': 'Flag',
+         'tooltip' : 'Checkable checkbox'
+      }, 
+      'color': {
+         'value': "(123,123,123)",
+         'regex': '^\(\d+\s*,\s*\d+\s*,\s*\d+\)$',
+         'type': 'color',   
+         'advanced': '1',
+         'display_text': 'Color'
+      }, 
+      'file': {
+         'value': "",
+         'advanced': '1',
+         'type' : 'file',
+         'display_text': 'Needed File',
+         'tooltip' : 'File needed by the plugin'
+      }, 
+      'text': {
+         'value': 'Wert',
+         'advanced': '1',
+         'display_text': 'Erweiterter Wert'
+      }
+   }
+   return config
 ```
