@@ -15,7 +15,8 @@ Basic installation on Ubuntu 14.04 64Bit, using python 3.4
 Tip:
 If python3.4 interpreter cannot find or locate the installed packages (pyside or numpy), please make sure that the right
 python interpreter is called (in case there are multiple installed).
-## Windows 7
+
+## Windows 7 (not supported)
 
 ### Python 3.4
 
