@@ -9,4 +9,4 @@ While the choice of using Python as programming language leads to a slightly slo
 
 # Architecture
 We divided PaPI in three main parts.
-![](https://github.com/TUB-Control/PaPI/media/PaPIStructureWithArrows.png)
+![](https://github.com/TUB-Control/PaPI/blob/media/PaPIStructureWithArrows.png)
