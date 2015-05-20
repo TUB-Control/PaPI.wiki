@@ -35,6 +35,12 @@ PaPI divided the plugin structure in 4 types of plugins:
 
 * PC Plugin(PCP): Parameter Control Plugin, runs in GUI process, used to be a control element for setting paramter of other plugins, e.g. Slider
 
+## Signal, Blocks and Parameters
+A PaPI Plugin can offer several signals to PaPI for other plugins to use. Each signal is owned by a signal block. A block in PaPI is a collection of signals that will be always synchronized. One could say that all signals of one block have the same sample time for PaPI and are send united.
+That means that signals of one block are always synchronous in their samples but two different blocks cannot be easily related to each other in respect to their samples. 
+
+One Plugin can offer multiple blocks and every block can offer an arbitrary number of signals.
+
 ## Plugin Architecture
 PaPI uses a flag based plugin interaction. That means that plugins that want to be integrated in PaPI need to implement a list of callback functions. These callback functions will be called by PaPI to use the plugin. There are some functions that must be implemented and some functions that are optional.
 
@@ -48,6 +54,8 @@ These three functions defines the core functionality of a plugin.
 ### Plugin init
 When creating a plugin the function start_init\initiate_layer_0 will be called.
 These functions can be used to do all basic initialization needed for the plugin to run, e.g. open widgets or open network connections. It is mandatory that this function returns true at the end otherwise the plugin will not be started!
+One important part of the init method is to define the signals this plugin will offer to PaPI.
+
 
 ### plugin execution
 When a plugin is started the normal operation loop will call the execute function of a block. That means
