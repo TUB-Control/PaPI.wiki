@@ -26,3 +26,8 @@ For processes to get messages, they need to subscribe signals of PaPI plugins.
 
 # PaPI Plugins
 ## Types
+PaPI divided the plugin structure in 4 types of plugins:
+* IO Plugin(IOP): Input-Output Plugins, runs in separate process, generates new data for PaPI, e.g. UDP Receiver, ORTD
+* DP Plugin(DPP):
+* VI Plugin(VIP):
+* PC Plugin(PCP):
