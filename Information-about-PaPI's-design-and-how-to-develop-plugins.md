@@ -12,4 +12,7 @@ We divided PaPI in three main parts:
 * PaPI Core
 * PaPI GUI
 * Plugin processes
+
 ![](https://github.com/TUB-Control/PaPI/blob/media/PaPIStructureWithArrows.png)
+
+Due to the fact that the PaPI Core was realized in python, simple multi-threading is not improving the performance (see python global interpreter lock). That is why PaPI is using a message based communication over multiple processes to increase performance.
