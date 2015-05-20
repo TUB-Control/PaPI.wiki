@@ -50,7 +50,7 @@ Mandatory to implement are:
 * `quit(self)`
 
 These three functions defines the core functionality of a plugin.
-
+To see more detailed information on how to create a plugin, refer to: [Design guide plugin](DesignPlugin)
 ### Plugin init
 When creating a plugin the function start_init\initiate_layer_0 will be called.
 These functions can be used to do all basic initialization needed for the plugin to run, e.g. open widgets or open network connections. It is mandatory that this function returns true at the end otherwise the plugin will not be started!
