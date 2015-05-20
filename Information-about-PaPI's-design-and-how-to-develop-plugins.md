@@ -8,5 +8,8 @@ PaPI's architecture should try to utilize the power of multi-processor systems b
 While the choice of using Python as programming language leads to a slightly slower execution speed, it allows a fast and ease development of new plugins.
 
 # Architecture
-We divided PaPI in three main parts.
+We divided PaPI in three main parts: 
+* PaPI Core
+* PaPI GUI
+* Plugin processes
 ![](https://github.com/TUB-Control/PaPI/blob/media/PaPIStructureWithArrows.png)
