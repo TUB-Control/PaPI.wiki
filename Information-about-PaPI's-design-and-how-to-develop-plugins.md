@@ -28,6 +28,9 @@ For processes to get messages, they need to subscribe signals of PaPI plugins.
 ## Types
 PaPI divided the plugin structure in 4 types of plugins:
 * IO Plugin(IOP): Input-Output Plugins, runs in separate process, generates new data for PaPI, e.g. UDP Receiver, ORTD
+
 * DP Plugin(DPP): Data Processing Plugins, runs in separate process, process data in PaPI, get data from PapI, generate new data for PaPI, e.g. adding signals
+
 * VI Plugin(VIP): Visual Plugin, runs in GUI process, used to display data, e.g. Plot
+
 * PC Plugin(PCP): Parameter Control Plugin, runs in GUI process, used to be a control element for setting paramter of other plugins, e.g. Slider
