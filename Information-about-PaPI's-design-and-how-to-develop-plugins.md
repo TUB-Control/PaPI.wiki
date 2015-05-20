@@ -46,8 +46,8 @@ PaPI uses a flag based plugin interaction. That means that plugins that want to 
 
 Mandatory to implement are:
 * `start_init(self, config=None)` [for IOP/DPP], `initiate_layer_0(self, config=None)` [for VIP/PCP]
-* execute(self, Data=None, block_name = None, plugin_uname = None)
-* quit(self)
+* `execute(self, Data=None, block_name = None, plugin_uname = None)`
+* `quit(self)`
 
 These three functions defines the core functionality of a plugin.
 
