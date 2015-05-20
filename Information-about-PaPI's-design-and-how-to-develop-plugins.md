@@ -24,3 +24,5 @@ The PaPI Core will create and manage a database with all open plugins and the da
 New plugins that generate data will send them to the PaPI Core. The core will do a look up in the routing table and redirect the message if there is a subscriber.
 For processes to get messages, they need to subscribe signals of PaPI plugins.
 
+# PaPI Plugins
+## Types
