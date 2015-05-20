@@ -41,6 +41,9 @@ That means that signals of one block are always synchronous in their samples but
 
 One Plugin can offer multiple blocks and every block can offer an arbitrary number of signals.
 
+Additionally to blocks and signals, plugins can offer parameters to PaPI. 
+Parameter can be changed using the GUI or PCPs.
+
 ## Plugin Architecture
 PaPI uses a flag based plugin interaction. That means that plugins that want to be integrated in PaPI need to implement a list of callback functions. These callback functions will be called by PaPI to use the plugin. There are some functions that must be implemented and some functions that are optional.
 
@@ -51,14 +54,23 @@ Mandatory to implement are:
 
 These three functions defines the core functionality of a plugin.
 To see more detailed information on how to create a plugin, refer to: [Design guide plugin](DesignPlugin)
+
 ### Plugin init
 When creating a plugin the function start_init\initiate_layer_0 will be called.
 These functions can be used to do all basic initialization needed for the plugin to run, e.g. open widgets or open network connections. It is mandatory that this function returns true at the end otherwise the plugin will not be started!
 One important part of the init method is to define the signals this plugin will offer to PaPI.
 
+This function should in simple cases also be used to create parameters, blocks and signals. 
 
 ### plugin execution
 When a plugin is started the normal operation loop will call the execute function of a block. That means
 all the execution logic of a plugin needs to be integrated in the execute function.
 It is important to note that the execute function is not allowed to block. When a blocking functionality is needed one can achieve that by using a thread.
+In this function new data can be sent to PaPI using a PaPI function.
+
+### plugin quit
+When a plugins is deleted, stopped or PaPI will end operation, the `quit()` function will be called to enable the plugin developer to clean things up, e.g. to close network connections or file handlers.
+
+### Additional functions
+For additional functions and deeper understanding or programming examples, please take a look at [Design guide plugin](DesignPlugin)
 
