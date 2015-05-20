@@ -34,3 +34,19 @@ PaPI divided the plugin structure in 4 types of plugins:
 * VI Plugin(VIP): Visual Plugin, runs in GUI process, used to display data, e.g. Plot
 
 * PC Plugin(PCP): Parameter Control Plugin, runs in GUI process, used to be a control element for setting paramter of other plugins, e.g. Slider
+
+## Plugin Architecture
+PaPI uses a flag based plugin interaction. That means that plugins that want to be integrated in PaPI need to implement a list of callback functions. These callback functions will be called by PaPI to use the plugin. There are some functions that must be implemented and some functions that are optional.
+
+Mandatory to implement are:
+* start_init(self, config=None) [for IOP/DPP], initiate_layer_0(self, config=None) [for VIP/PCP]
+* execute(self, Data=None, block_name = None, plugin_uname = None)
+* quit(self)
+
+These three functions defines the core functionality of a plugin.
+
+When creating a plugin the function start_init\initiate_layer_0 will be called.
+These functions can be used to do all basic initialization needed for the plugin to run, e.g. open widgets or open network connections. It is mandatory that this function returns true at the end otherwise the plugin will not be started!
+
+When a plugin is stated
+
