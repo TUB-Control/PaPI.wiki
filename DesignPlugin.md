@@ -3,7 +3,7 @@
 ## How to ...
 ### ... start
 
-It is recommended to use a given a template as entry point for the development of an own plugin. The template files can be found in `papi/plugin/templates`.
+It is recommended to use a given template as entry point for the development of an own plugin. The template files can be found in `papi/plugin/templates`.
 
 * `IOP_DPP_template.py` - template for the development of IO-Plugins or Data Processing Plugin. 
 * `visual_template.py` - template for the development of visual Plugin.
