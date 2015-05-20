@@ -45,8 +45,12 @@ Mandatory to implement are:
 
 These three functions defines the core functionality of a plugin.
 
+### Plugin init
 When creating a plugin the function start_init\initiate_layer_0 will be called.
 These functions can be used to do all basic initialization needed for the plugin to run, e.g. open widgets or open network connections. It is mandatory that this function returns true at the end otherwise the plugin will not be started!
 
-When a plugin is stated
+### plugin execution
+When a plugin is started the normal operation loop will call the execute function of a block. That means
+all the execution logic of a plugin needs to be integrated in the execute function.
+It is important to note that the execute function is not allowed to block. When a blocking functionality is needed one can achieve that by using a thread.
 
