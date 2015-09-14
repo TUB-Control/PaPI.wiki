@@ -1,6 +1,8 @@
 Welcome to the PaPI wiki!
 
 
-[Design guide plugin](DesignPlugin)
+[Documentation](http://tub-control.github.io/PaPI/)
 
-[Installation](Installation)
+[Manual](http://tub-control.github.io/PaPI/papi.manual.html)
+
+[Installation](http://tub-control.github.io/PaPI/papi.manual.1_installation.html)
